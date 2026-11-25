@@ -1,0 +1,18 @@
+{
+    "timestamp": "2026-10-07T06:30:00+09:00",
+    "count": 3,
+    "persons": [
+        {
+            "id": 1,
+            "confidence": 0.96
+        },
+        {
+            "id": 2,
+            "confidence": 0.91
+        },
+        {
+            "id": 3,
+            "confidence": 0.88
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+
+/* 基本設定 */
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: "Helvetica Neue", Arial,
+        "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+        "Yu Gothic", Meiryo, sans-serif;
+
+    background: white;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* ヘッダー・フッター */
+header, footer, #menu-area,
+.menu-top, .menu-button {
+    color: white;
+    background: rgb(58, 58, 71);
+}
+
+header {
+    padding: 1em;
+    border-bottom: 1px solid gray;
+}
+
+header h2 {
+    margin: 0;
+}
+
+footer {
+    padding: 0.5em 1em;
+    border-top: 1px solid gray;
+}
+
+/* メインレイアウト */
+.flex {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+
+/* メニュー */
+#menu-area {
+    flex: 0 0 200px;
+}
+
+.menu-top {
+    padding: 0.5em 1em;
+    border-bottom: 1px solid gray;
+}
+
+.menu-button {
+    display: block;
+    width: 100%;
+    padding: 1em;
+
+    text-align: left;
+    cursor: pointer;
+
+    border: solid gray;
+    border-width: 0 1px 1px 0;
+    box-sizing: border-box;
+}
+
+.menu-button:hover {
+    background: rgb(30, 30, 39);
+}
+
+/* コンテンツ表示領域 */
+#main-area {
+    flex: 1;
+    min-width: 0;
+
+    color: rgb(58, 58, 71);
+    background: lightgray;
+}
+
+.table-area{
+    color: gray;
+    background: white;
+
+    margin: 0.5em 1em 1em 1em;
+    padding: 0.5em 1em 1em 0.5em;
+    border-radius: 20px;
+}
+
+.page {
+    min-width: 0;
+}
+
+.common-bg {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* 見出し */
+h3 {
+    margin: 1em 0em 0em 1.5em ;
+}
+
+section{
+    display: block;
+}
