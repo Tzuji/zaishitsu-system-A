@@ -17,9 +17,16 @@ def api_status():
     
     state = "present" if data["count"] > 0 else "absent"
     # ｛｝の内容をJSONにして返す
-    return jsonify({"state": state, "count": data["count"], "timestamp": data["timestamp"]})
+    return jsonify({"count": data["count"], "timestamp": data["timestamp"]})
+
+# /api/historyにアクセスしたらこの関数を動かす
+@app.route("/api/history")
+def api_history():
+    with open('../data/history.json', 'r', encoding='utf-8') as f:
+        data = json.load(f)
+
+    return jsonify(data)
 
 # python web.pyで実行したときにサーバーを起動する
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=8000)
-    

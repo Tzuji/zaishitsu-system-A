@@ -19,13 +19,6 @@
         <nav id="menu-area">
             <div class="menu-top">menu</div>
 
-            <button type="button" class="menu-button" data-page="status-page">
-                page1
-            </button>
-
-            <button type="button" class="menu-button" data-page="history-page">
-                page2
-            </button>
         </nav>
 
         <!-- コンテンツ表示領域 -->
@@ -34,17 +27,11 @@
             <!--page 1-->
             <div>
                 <!--在室状況-->
-                <section id="status-section" class="page">
+                <section id="status-section">
                     <div class="common-bg">
                         <h3>在室状況</h3>
                         <div class="table-area">
                             <table>
-                                <tr>
-                                    <th>状況</th>
-                                    <td>
-                                        <div id="status">読み込み中...</div>
-                                    </td>
-                                </tr>
                                 <tr>
                                     <th>人数</th>
                                     <td>
@@ -62,17 +49,22 @@
                     </div>
                 </section>
 
-                <!--在室履歴-->
+                <!-- 在室履歴 -->
                 <section id="history-section" class="page">
                     <div class="common-bg">
                         <h3>在室履歴</h3>
                         <div class="table-area">
                             <table id="history-table">
-                                <tr>
-                                    <th>日時</th>
-                                    <th>人数</th>
-                                    <th>状況</th>
-                                </tr>
+                                <thead>
+                                    <tr>
+                                        <th>日時</th>
+                                        <th>人数</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="history-body">
+                                    <!-- JavaScriptで履歴を追加 -->
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -87,6 +79,7 @@
     </footer>
 
     <script src="{{ url_for('static', filename='status.js')}}"></script>
+    <script src="{{ url_for('static', filename='history.js')}}"></script>
 </body>
 
 </html>
