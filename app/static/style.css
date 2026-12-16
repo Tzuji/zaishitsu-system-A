@@ -45,33 +45,6 @@ footer {
     min-height: 0;
 }
 
-/* メニュー */
-#menu-area {
-    flex: 0 0 200px;
-}
-
-.menu-top {
-    padding: 0.5em 1em;
-    border-bottom: 1px solid gray;
-}
-
-.menu-button {
-    display: block;
-    width: 100%;
-    padding: 1em;
-
-    text-align: left;
-    cursor: pointer;
-
-    border: solid gray;
-    border-width: 0 1px 1px 0;
-    box-sizing: border-box;
-}
-
-.menu-button:hover {
-    background: rgb(30, 30, 39);
-}
-
 /* コンテンツ表示領域 */
 #main-area {
     flex: 1;
